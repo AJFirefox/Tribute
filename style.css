@@ -1,7 +1,60 @@
 img {
-
+	border: 3px solid #ddd;
+	border-radius: 300PX;
+	border-color: black;
+	padding: 0px;
+	width: 500px;
+ 	display: block;
+  	margin-left: auto;
+  	margin-right: auto;
 }
 
 h1 {
 	text-align: center;
+	font-size: 40px;
+}
+
+h2 {
+	text-align: center;
+	font-size: 28px;
+}
+
+body {
+	background-color: lightseagreen;
+	font-family: fantasy;
+	font-weight: lighter;
+	text-align: center;
+	margin: auto;
+}
+
+.important {
+	text-align: center;
+	font-weight: 500;
+	font-size: 22px;
+	font-family: Lucida Handwriting ;
+}
+
+ul {
+	text-align: center;
+	list-style-position: inside;
+}
+
+p {
+	font-size: 18px;
+}
+
+.quote {
+	border: 5px solid #ddd;
+	border-color: black;
+	border-radius: 10px;
+	padding: 3px;
+	border-width: 6px;
+}
+
+.works {
+	border: 5px solid #ddd;
+	border-radius: 5px;
+	border-color: black;
+	background-color: lightseagreen;
+	padding: 3px;
 }

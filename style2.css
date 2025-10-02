@@ -1,0 +1,14 @@
+body {
+	background-color: lightseagreen;
+	font-family: "Times New Roman", Times, serif;
+	font-weight: bolder;
+	text-align: center;
+}
+
+.tribute {
+	border: 5px solid #ddd;
+	border-radius: 5px;
+	border-color: black;
+	background-color: lightseagreen;
+	padding: 3px;
+}
